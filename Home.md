@@ -1,5 +1,7 @@
 # Welcome to the fuelCalculatorC wiki!
 
+![](https://imgur.com/a/9F0ZI8X)
+
 There isn't much to talk about here, other than the fact that you can use this for various racing sims.
 
 ## Sims I've tested this program in
