@@ -1,6 +1,6 @@
 # Welcome to the fuelCalculatorC wiki!
 
-<blockquote class="imgur-embed-pub" lang="en" data-id="a/9F0ZI8X"  ><a href="//imgur.com/a/9F0ZI8X">Corvette</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+![wmHsbFh](https://github.com/Muhammad-Sawaiz-Karim/fuelCalculatorC/assets/146144572/2f6f93d7-d4ab-4eb9-bff9-af4d64ba2603)
 
 There isn't much to talk about here, other than the fact that you can use this for various racing sims.
 
